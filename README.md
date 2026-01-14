@@ -21,7 +21,7 @@ Thực hiện các bước sau để thiết lập dự án:
 Clone repository của dự án về máy tính của bạn:
 ```bash
 git clone <repository-url>
-cd odoo-japan-project
+cd Odoo
 ```
 
 ### 2. Cài Đặt Các Gói Python
